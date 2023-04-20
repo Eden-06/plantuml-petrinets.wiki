@@ -3,7 +3,7 @@ Welcome to the plantuml-petrinets wiki!
 
 ```plantuml
 @startuml
-!include "https://github.com/Eden-06/plantuml-petrinets/releases/download/v0.1.1/plantuml-petrinets.iuml"
+!include https://raw.githubusercontent.com/Eden-06/plantuml-petrinets/main/plantuml-petrinets.iuml
 
 digraph PTnet {
 
